@@ -40,6 +40,12 @@ A full end-to-end platform spanning mobile, embedded hardware, and backend:
 
 ---
 
+## Personal Project — Multi-Tenant ERP (SaaS)
+
+An inventory & invoicing ERP system built in Laravel, currently running in production with a real client with zero reported failures. Now being rebuilt from the ground up — not a code migration, a full architectural rework — to support **multi-tenancy** and be offered as a SaaS product to multiple clients.
+
+---
+
 ## Tech Stack
 
 **Mobile & Embedded**
