@@ -40,9 +40,11 @@ A full end-to-end platform spanning mobile, embedded hardware, and backend:
 
 ---
 
-## Personal Project — Multi-Tenant ERP (SaaS)
+## Personal Project — Factura Max (Guatemala e-Invoicing / FEL)
 
-An inventory & invoicing ERP system built in Laravel, currently running in production with a real client with zero reported failures. Now being rebuilt from the ground up — not a code migration, a full architectural rework — to support **multi-tenancy** and be offered as a SaaS product to multiple clients.
+A full e-invoicing suite for Guatemala's **FEL** (Facturación Electrónica en Línea) tax system, made up of a **Laravel API** (JWT auth), a **React** admin panel (CoreUI), and a **Flutter** mobile POS app running in kiosk mode on tablets. Direct integration with Guatemala's tax authority for electronic invoice issuance (auth, NIT validation, digital certificate handling). Currently running in production with a real client with zero reported failures.
+
+Now being rebuilt from the ground up — not a code migration, a full architectural rework — to support **multi-tenancy** and be offered as a SaaS product to multiple clients.
 
 ---
 
