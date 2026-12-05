@@ -4,7 +4,7 @@
 
 ### Full-Stack Software Engineer · Android & Backend · IoT / Embedded Systems
 
-📍 Guatemala City, Guatemala · Open to on-site / hybrid roles · Available to travel (valid passport)
+📍 Zone 18, Guatemala City, Guatemala · Available immediately · Open to on-site / hybrid roles · Available to travel (valid passport)
 
 [![Email](https://img.shields.io/badge/Email-alexrodriguezbenitez%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:alexrodriguezbenitez@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alexrodben-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/alexrodben)
@@ -18,31 +18,30 @@
 
 ## Professional Summary
 
-Software engineer with **9+ years in technology**. I started in systems administration and nationwide software support, and today I build products end to end: **Spring Boot** and **Laravel** microservices deployed on **AWS** with Docker and CI/CD, web frontends in **Vue.js** and **React**, and **Android (Kotlin)** apps integrated with custom hardware (**ESP32 / Arduino**, MDB/DEX).
+Software engineer with **9+ years in technology**. I started in systems administration and nationwide software support, and today I build products end to end: **Spring Boot**, **Laravel** and **Node.js** microservices deployed on **AWS** with Docker and CI/CD, web frontends in **Vue.js** and **React**, and **Android (Kotlin)** apps integrated with custom hardware (**ESP32 / Arduino**, MDB/DEX).
 
 Systems I have running in production:
 
 - Real-time remote control of a **45-device vending fleet operating 24/7**.
 - An **electronic invoicing system integrated with Guatemala's FEL/SAT**, in production for **2+ years**, now evolving into a multi-tenant SaaS ERP.
 
-Currently leading a **4-person team** deploying medical kiosks.
+Led a **4-person team** during a medical kiosk installation at Digital MD.
 
 ---
 
 ## Professional Experience
 
-### Mobile Applications Engineer & Developer — **Digital MD** (El Salvador)
-*July 2026 – Present* · Transferred from Global Software Factory (sister company)
+### Global Software Factory · *July 2021 – October 2026*
+*Continuous career with the same team and management; payroll changed by project.*
 
-- Lead a 4-person team installing and commissioning medical kiosks.
+#### Applications Developer Engineer (Full Stack) — **Global Software Factory** (Guatemala)
+*November 2024 – October 2026*
 
-### Full-Stack Software Engineer — **Global Software Factory**
-*November 2024 – June 2026*
-
-- Built the **Android apps** (Kotlin, multi-module architecture with AIDL) that operate a **45-device vending fleet**, with serial/BLE communication to ESP32/Arduino, MDB/DEX protocols and custom-designed control boards.
-- Implemented **real-time remote control** (dispensing, door opening, reboots, configuration) with WebSockets, then **migrated it to MQTT** to gain reliability and scale from a handful of connections to the full fleet, running 24/7.
-- Built **Spring Boot microservices** (authentication, sales, statistics, billing, payment gateways) and a **Laravel** remote-management platform for the technical team.
-- Developed the **Vue.js** frontend for billing systems and a **React** IoT monitoring platform on top of those backends.
+- Built and evolved the **Android apps** that operate a **45-device vending fleet**: **v1** Java Android with an Ubuntu server controlling the machine; **v2** Java with native serial services; **v3** Kotlin, with a service app (driver) connected via AIDL to view apps — different UIs on a single controller. Serial/BLE communication to ESP32/Arduino, MDB/DEX protocols and custom-designed control boards.
+- Built and evolved **real-time remote control** (dispensing, door opening, reboots, configuration) across three versions: **v1** Node.js (Express + WebSockets) on an Ubuntu VPS; **v2** serverless with AWS Lambda and API Gateway; **v3** **MQTT**, cutting network usage, avoiding disconnects on unstable networks and scaling from a handful of connections to the full fleet, running 24/7.
+- Built **Java / Spring Boot microservices** (authentication, sales, statistics, billing, payment gateways).
+- Analyzed functional requirements and designed the data models and architecture of the vending fleet microservices and web platforms.
+- Built the **React** web app for vending fleet control and monitoring, the **Laravel + React** web support platform for the technical team, and the **Vue.js** frontend for billing systems, all on top of those backends.
 - Managed **AWS** infrastructure (EC2, Route 53, S3, Lambda, API Gateway) and VPS with external services and bridges.
 - **Achievement:** scaled the IoT device-management platform to multi-client, improving synchronization across hardware, backend and apps.
 
@@ -56,8 +55,14 @@ Currently leading a **4-person team** deploying medical kiosks.
 
 </details>
 
-### Software Support Engineer — **Muhlbauer ID Services**
-*July 2021 – October 2024*
+#### Mobile Applications Engineer & Developer — **Digital MD** (El Salvador)
+*June 2026 – October 2026* · Parallel assignment to Digital MD, a company in the same group — medical kiosk project and continued vending fleet work
+
+- Led a 4-person team during the installation and commissioning of medical kiosks.
+- Continued development of the vending fleet apps and services, and built the **React** frontend for the kiosks' medical records, presenting data from the backend connected to the medical kiosk.
+
+#### Local Software IT Technician — GSF outsourcing for **Muhlbauer ID Services** (RENAP project)
+*July 2021 – December 2024* · Joined GSF as a Junior Java Developer and moved to level 2–3 software support; on Muhlbauer's payroll from October 2021.
 
 - Diagnosed failures from logs across a network of **700+ devices nationwide** (including RENAP sites) and documented findings for the development team (Java, microservices).
 - Found that most failures were solved by restarting services in the right order and **automated it into a self-service script** for end users — **reducing field visits by 90%**; also built mass-update scripts for the technical team.
@@ -67,8 +72,8 @@ Currently leading a **4-person team** deploying medical kiosks.
 ### IT Manager / Systems Administrator — **Distribuidora de Viniles, S.A.**
 *January 2017 – June 2021*
 
-- Owned full IT operations for **3 wholesale companies**: systems, servers, networks and structured cabling, printers and CCTV.
-- Developed internal software (Java, PHP, Android, SQL Server) for bank reconciliation and inventory control.
+- Owned full IT operations for **3 wholesale companies**: systems, Windows Server (Active Directory) and Linux servers — including physical servers in Tigo's data center, managed remotely —, networks and structured cabling, printers and CCTV.
+- Developed internal web and Android software (Java, PHP, Laravel, JavaScript, SQL Server, MySQL, SOAP web services) for bank reconciliation and inventory control.
 - Supervised one IT staff member and coordinated interns.
 
 ---
@@ -94,16 +99,16 @@ Multi-tenant platform where one user manages several companies with different ro
 
 `Arduino` `FlySky RC` `IBT-2 drivers (PWM)` `Power electronics` `Welding`
 
-A ~50 lb robot designed and built from scratch for a participating team: welded chassis and armor, drive from drill motors (45 N·m per wheel) on 12 V AGM batteries, and a chain-driven spinning weapon with a brake disc. Controlled with Arduino, FlySky radio and IBT-2 PWM drivers.
+A ~50 lb robot I designed and built from scratch for my team: welded chassis and armor, drive from drill motors (45 N·m per wheel) on 12 V AGM batteries, and a chain-driven spinning weapon with a brake disc. Controlled with Arduino, FlySky radio and IBT-2 PWM drivers.
 
 ---
 
 ## Education
 
 **Universidad Mariano Gálvez de Guatemala** — B.S. Systems Engineering (Ingeniería en Sistemas)
-*2017 – 2026* · Coursework completed November 2026; graduation process in 2027. Graduation project: Factura Max.
+*2017 – 2026* · Coursework completed November 2026 (250 of 250 credits); graduation process in 2027. Graduation project: Factura Max.
 
-**Instituto Guatemalteco Español** — High School Diploma
+**Instituto Guatemalteco Español** — *Perito Contador con Orientación en Computación* (High School Diploma in Accounting with a Computing concentration)
 *2014 – 2016*
 
 ---
@@ -112,12 +117,14 @@ A ~50 lb robot designed and built from scratch for a participating team: welded 
 
 | Area | Technologies |
 |---|---|
-| **Backend** | Java, Spring Boot, PHP, Laravel (Inertia, Filament, Reverb), C#, Node.js, REST APIs, microservices, JWT, multi-tenancy, MQTT, WebSockets, Pest, Git |
-| **Frontend** | Vue 3, React, Tailwind CSS, AngularJS, JavaScript, TypeScript |
+| **Backend** | Java, Spring Boot, Node.js (Express), PHP, Laravel (Inertia, Filament, Reverb), C# / .NET (training), REST APIs, microservices, JWT, multi-tenancy, MQTT, WebSockets, Pest, Git |
+| **Frontend** | Vue 3, React, Angular & AngularJS, Tailwind CSS, JavaScript, TypeScript |
 | **Mobile** | Kotlin, Android SDK, AIDL, multi-module architecture, Flutter, React Native |
 | **IoT & Embedded** | ESP32, Arduino, MDB/DEX protocols, serial/BLE, PCB design, power electronics, PWM motor control, soldering/welding |
-| **Cloud & DevOps** | AWS (EC2, Route 53, S3, Lambda, API Gateway), Docker, CI/CD (GitHub Actions), VPS, Firebase, home lab |
-| **Databases** | MySQL, MariaDB, SQL Server, SQLite |
+| **Cloud & DevOps** | AWS (EC2, Route 53, S3, Lambda, API Gateway), Microsoft Azure (basics), Docker, CI/CD (GitHub Actions), Linux VPS (Ubuntu) and physical servers, Firebase, home lab |
+| **Databases** | MySQL, MariaDB, SQL Server, SQLite, stored procedures (academic and Oracle course) |
+| **Analysis & Design** | UML (use case, activity, state and class diagrams), entity-relationship models, data modeling, technical documentation |
+| **Additional Training** | C# / .NET console and Windows Forms apps (mini-games, point-of-sale course project), academic compiler for a custom language (lexical and syntax analysis with error detection), C and Go learning projects |
 | **Networks & Systems** | CCNA, Linux, Unix, systems administration, structured cabling, CCTV, hardware support |
 | **Leadership** | Technical team coordination, field deployments, SLA compliance, technical documentation |
 
@@ -145,10 +152,31 @@ A ~50 lb robot designed and built from scratch for a participating team: welded 
 
 ---
 
+## Certifications & Courses
+
+| Course | Institution | Date |
+|---|---|---|
+| AWS Cloud Architecting (60 h) | INTECAP | Jul–Nov 2026 |
+| IT Network & Telecommunications Equipment Administrator — CISCO (mid-level occupational certificate) | INTECAP | Jan 2020 |
+| CCNA Routing and Switching: Introduction to Networks | Cisco Networking Academy / INTECAP | Apr 2019 |
+| CCNA Routing and Switching: Routing and Switching Essentials | Cisco Networking Academy / INTECAP | Jul 2019 |
+| Networking Essentials (70 h) | Cisco Networking Academy / INTECAP | Dec 2018 |
+| C# and .NET Core Fundamentals | Udemy | 2019 |
+| Professional Sales System in C#, SQL Server and .NET Framework | Udemy | 2019 |
+| Java and Android Application Developer | INTECAP | 2020 |
+| Java Programming — Intermediate (20 h) | INTECAP | Jul 2018 |
+| JavaScript Programming — Basic & Complementary (40 h) | INTECAP | Nov–Dec 2018 |
+| Advanced PHP Web Programming (20 h) | INTECAP | Sep 2017 |
+| Programming Essentials in Python (40 h) | Cisco / INTECAP | Mar 2019 |
+| C++ Essentials, Linux Essentials, Cybersecurity Essentials | Cisco / INTECAP | 2019 |
+| Technical English (oral and written comprehension) | INTECAP | Aug 2019 |
+
+---
+
 ## Languages
 
 - **Spanish** — Native
-- **English** — Intermediate (technical reading and documentation)
+- **English** — Intermediate (technical reading and documentation); studied through Advanced 4 at the UMG Language School (2025–2026)
 
 ---
 
