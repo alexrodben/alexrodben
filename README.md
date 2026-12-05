@@ -1,10 +1,12 @@
 <div align="center">
 
+**English** · [Español](README.es.md)
+
 # George Alexandher Rodríguez Benitez
 
 ### Full-Stack Software Engineer · Android & Backend · IoT / Embedded Systems
 
-📍 Zone 18, Guatemala City, Guatemala · Available immediately · Open to on-site / hybrid roles · Available to travel (valid passport)
+📍 Guatemala City, Guatemala · Available immediately · Open to on-site / hybrid roles · Available to travel (valid passport)
 
 [![Email](https://img.shields.io/badge/Email-alexrodriguezbenitez%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:alexrodriguezbenitez@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alexrodben-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/alexrodben)
